@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FreeSilience</title>
+<link rel="icon" href="/piloto.ico">
+<script>(function(){var t=localStorage.getItem('piloto_tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro');document.documentElement.dataset.tema=t})()</script>
+<link rel="stylesheet" href="/ui.css">
+<script src="/ui_i18n.js"></script>
+</head>
+<body>
+<div id="app">
+  <aside id="side" aria-label="Navegación">
+    <div class="marca">
+      <span class="logo"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M12 1A13.5 13.5 0 0 0 23 12A13.5 13.5 0 0 0 12 23A13.5 13.5 0 0 0 1 12A13.5 13.5 0 0 0 12 1Z"/></svg></span>
+      <span>FreeSilience</span><span class="sp"></span>
+      <button class="ibtn" data-act="tema" title="Cambiar entre tema claro y oscuro" id="btnTema"></button>
+    </div>
+    <div class="side-top">
+      <button class="btn-nueva" data-act="nueva" id="btnNueva"></button>
+      <label class="busca"><span id="icBusca"></span><input id="busca" placeholder="Buscar conversaciones" autocomplete="off"></label>
+    </div>
+    <div class="side-lista" id="lista"></div>
+    <nav class="side-pie" id="pie"></nav>
+  </aside>
+  <main id="main">
+    <header id="top"></header>
+    <section id="vista-chat">
+      <div id="chat"></div>
+      <div id="redactor"><div class="col">
+        <div id="avisoCaja"></div>
+        <div class="caja">
+          <div id="pend"></div>
+          <textarea id="txt" rows="1" placeholder="Escribe un mensaje…" aria-label="Mensaje"></textarea>
+          <div class="fila" id="chips"></div>
+        </div>
+        <div class="bajo" id="bajo"></div>
+      </div></div>
+    </section>
+    <section id="vista-pagina"></section>
+  </main>
+</div>
+<input type="file" id="fich" multiple hidden>
+<div id="velo"></div>
+<div id="avisos" aria-live="polite"></div>
+<div id="soltar">Suelta los archivos para adjuntarlos</div>
+<script src="/ui.js"></script>
+<script src="/pro.js"></script>
+<script src="/ui_paginas.js"></script>
+</body>
+</html>
