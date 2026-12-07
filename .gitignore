@@ -1,0 +1,6 @@
+app/datos/
+app/modelos/
+app/modelos_locales/
+app/motor_local/
+__pycache__/
+*.pyc
