@@ -1,0 +1,6 @@
+numpy
+pypdf
+huggingface_hub
+# opcionales
+fastembed      # RAG denso + reordenador (si no, solo BM25)
+pywebview      # ventana propia (si no, se abre el navegador)
